@@ -25,8 +25,7 @@ Webページの作成はhtml,css,jsをよういて作成、
 # 言語、テンプレートエンジン、ツール
 
 1. unity
-2. mysql
-3. apache
-4. githubde
-5. html,css,js
-6. jquey.ajax
+2. mysql,apache(XAMPP)
+3. githubde
+4. html,css,js
+5. jquey.ajax
