@@ -26,6 +26,6 @@ Webページの作成はhtml,css,jsをよういて作成、
 
 1. unity
 2. mysql,apache(XAMPP)
-3. githubde
+3. githubDesktop
 4. html,css,js
 5. jquey.ajax
