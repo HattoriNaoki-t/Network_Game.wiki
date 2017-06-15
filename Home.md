@@ -3,7 +3,6 @@ Welcome to the Network_Game wiki!
 # ゲーム概念
 
 このゲームは、ネットワークとWeb画面構築を売りにするために
-
 作成するので、ゲーム内容はシンプルに軽くまとめる。
 
 流れとしては、playerDateをDBから受取り、
